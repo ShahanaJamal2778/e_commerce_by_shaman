@@ -50,8 +50,6 @@ import KidsWearPage from "./components/Pages/KidsWearPage.jsx";
 import ElecttronicsPage from "./components/Pages/ElectronicsPage.jsx";
 import CartPage from "./components/cart/cartPage.jsx";
 import { CartProvider } from "./components/context/CartContext";
-import Success from "./components/checkout/success.jsx";
-import Cancel from "./components/checkout/cancel.jsx";
 
 const App = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(
@@ -117,8 +115,7 @@ const App = () => {
 
           {/* DEFAULT / REDIRECT */}
           <Route path="*" element={<Navigate to="/login" />} />
-          <Route path="/success" element={<Success />} />
-          <Route path="/cancel" element={<Cancel />} />
+          
 
         </Routes>
       </CartProvider>
