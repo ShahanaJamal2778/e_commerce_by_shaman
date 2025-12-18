@@ -1,15 +1,4 @@
-import React from "react";
-import Navbar from "./components/Navbar/Navbar";
-import Hero from "./components/Hero/Hero";
-import Products from "./components/Products/Products";
-import AOS from "aos";
-import "aos/dist/aos.css";
-import TopProducts from "./components/TopProducts/TopProducts";
-import Banner from "./components/Banner/Banner";
-import Subscribe from "./components/Subscribe/Subscribe";
-import Testimonials from "./components/Testimonials/Testimonials";
-import Footer from "./components/Footer/Footer";
-import Popup from "./components/Popup/Popup";
+
 
 
 
@@ -49,21 +38,27 @@ import Popup from "./components/Popup/Popup";
 // export default App;
 
 
-import { Routes, Route } from "react-router-dom";
-// import SignupPage from "./components/SignupPage";
-import LoginPage from "./components/Loginpage.jsx";
+import React, { useEffect, useState } from "react";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import AOS from "aos";
+
+import LoginPage from "./components/Pages/LoginPage.jsx";
+import HomePage from "./components/Pages/HomePage.jsx";
 import MenWearPage from "./components/Pages/MensWearPage.jsx";
-import ElecttronicsPage  from "./components/Pages/ElectronicsPage.jsx";
-import KidsWearPage  from "./components/Pages/KidsWearPage.jsx";
-import WomenWearPage  from "./components/Pages/WomenWearPage.jsx";
-// import HomePage  from "./components/Pages/HomePage.jsx";
+import WomenWearPage from "./components/Pages/WomenWearPage.jsx";
+import KidsWearPage from "./components/Pages/KidsWearPage.jsx";
+import ElecttronicsPage from "./components/Pages/ElectronicsPage.jsx";
+import CartPage from "./components/cart/cartPage.jsx";
+import { CartProvider } from "./components/context/CartContext";
+import Success from "./components/checkout/success.jsx";
+import Cancel from "./components/checkout/cancel.jsx";
 
 const App = () => {
-  const [orderPopup, setOrderPopup] = React.useState(false);
+  const [isLoggedIn, setIsLoggedIn] = useState(
+    localStorage.getItem("isLoggedIn") === "true"
+  );
 
-  const handleOrderPopup = () => setOrderPopup(!orderPopup);
-
-  React.useEffect(() => {
+  useEffect(() => {
     AOS.init({
       offset: 100,
       duration: 800,
@@ -74,41 +69,62 @@ const App = () => {
   }, []);
 
   return (
+
     <div className="bg-white dark:bg-gray-900 dark:text-white duration-200">
+      <CartProvider>
+        <Routes>
+          {/* LOGIN */}
+          <Route
+            path="/login"
+            element={
+              isLoggedIn ? (
+                <Navigate to="/home" />
+              ) : (
+                <LoginPage onLogin={() => setIsLoggedIn(true)} />
+              )
+            }
+          />
 
-      <Routes>
-        {/* HOME PAGE */}
-        <Route
-          path="/"
-          element={
-            <>
-              <Navbar handleOrderPopup={handleOrderPopup} />
-              <Hero handleOrderPopup={handleOrderPopup} />
-              <Products />
-              <TopProducts handleOrderPopup={handleOrderPopup} />
-              <Banner />
-              <Subscribe />
-              <Products />
-              <Testimonials />
-              <Footer />
-              <Popup orderPopup={orderPopup} setOrderPopup={setOrderPopup} />
-            </>
-          }
-        />
+          {/* HOME */}
+          <Route
+            path="/home"
+            element={isLoggedIn ? <HomePage /> : <Navigate to="/login" />}
+          />
 
-        {/* AUTH PAGES */}
-        {/* <Route path="/signup" element={<SignupPage />} /> */}
-        <Route path="/login" element={<LoginPage />} />
-        <Route path="/men" element={<MenWearPage />} />
-         {/* {/* <Route path="/" element={<HomePage/>} /> */}
-  <Route path="/women" element={<WomenWearPage/>} /> 
-  <Route path="/kids" element={<KidsWearPage/>} /> 
- 
-  // <Route path="/electronics" element={<ElecttronicsPage />} /> 
+          {/* CATEGORY PAGES */}
+          <Route
+            path="/men"
+            element={isLoggedIn ? <MenWearPage /> : <Navigate to="/login" />}
+          />
+          <Route
+            path="/women"
+            element={isLoggedIn ? <WomenWearPage /> : <Navigate to="/login" />}
+          />
+          <Route
+            path="/kids"
+            element={isLoggedIn ? <KidsWearPage /> : <Navigate to="/login" />}
+          />
+          <Route
+            path="/electronics"
+            element={isLoggedIn ? <ElecttronicsPage /> : <Navigate to="/login" />}
+          />
 
-      </Routes>
+          {/* CART / CHECKOUT PAGE */}
+          <Route
+            path="/cart"
+            element={isLoggedIn ? <CartPage /> : <Navigate to="/login" />}
+          />
+
+          {/* DEFAULT / REDIRECT */}
+          <Route path="*" element={<Navigate to="/login" />} />
+          <Route path="/success" element={<Success />} />
+          <Route path="/cancel" element={<Cancel />} />
+
+        </Routes>
+      </CartProvider>
 
     </div>
+
   );
 };
 

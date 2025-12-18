@@ -36,7 +36,7 @@ const Hero = ({ handleOrderPopup }) => {
     speed: 800,
     slidesToScroll: 1,
     autoplay: true,
-    autoplaySpeed: 1000,
+    autoplaySpeed: 3000,
     cssEase: "ease-in-out",
     pauseOnHover: false,
     pauseOnFocus: true,

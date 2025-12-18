@@ -6,7 +6,7 @@ import { FaCaretDown } from "react-icons/fa";
 import DarkMode from "./DarkMode";
 
 const Menu = [
-  { id: 1, name: "Home", link: "/#" },
+  { id: 1, name: "Home", link: "/home" },
   { id: 2, name: "Electronics", link: "/electronics" },
   { id: 3, name: "Kids Wear", link: "/kids" },
   { id: 4, name: "Mens Wear", link: "/men" },

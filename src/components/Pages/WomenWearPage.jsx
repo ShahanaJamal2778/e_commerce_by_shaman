@@ -14,45 +14,11 @@ import Subscribe from "../Subscribe/Subscribe";
 import Popup from "../Popup/Popup";
 import FAQ from "../FAQ/FAQ";
 import BannerSection from "../Banner/BannerSection";
-
+import Testimonials from "../Testimonials/Testimonials"
 import React from 'react'
 
 function WomenWearPage() {
   const [orderPopup, setOrderPopup] = React.useState(false);
-// const womenProducts = [
-//   {
-//     id: 1,
-//     img: Img1,
-//     title: "Women Ethnic",
-//     rating: 5.0,
-//     color: "White",
-//     aosDelay: "0",
-//   },
-//   {
-//     id: 2,
-//     img: Img2,
-//     title: "Women Western",
-//     rating: 4.5,
-//     color: "Red",
-//     aosDelay: "200",
-//   },
-//   {
-//     id: 3,
-//     img: Img3,
-//     title: "Goggles",
-//     rating: 4.7,
-//     color: "Brown",
-//     aosDelay: "400",
-//   },
-//   {
-//     id: 4,
-//     img: Img4,
-//     title: "Printed T-Shirt",
-//     rating: 4.4,
-//     color: "Yellow",
-//     aosDelay: "600",
-//   },
-// ];
 
 
 
@@ -69,6 +35,7 @@ const womenProducts = [
     rating: 4.8,
     color: "Black",
     aosDelay: "0",
+     price: 24, 
   },
   {
     id: 2,
@@ -77,6 +44,7 @@ const womenProducts = [
     rating: 4.7,
     color: "Blue",
     aosDelay: "200",
+     price: 28, 
   },
   {
     id: 3,
@@ -85,6 +53,7 @@ const womenProducts = [
     rating: 4.5,
     color: "Grey",
     aosDelay: "400",
+     price: 26, 
   },
   {
     id: 4,
@@ -93,6 +62,7 @@ const womenProducts = [
     rating: 4.9,
     color: "White",
     aosDelay: "600",
+    price: 26, 
   },
 ];
 
@@ -133,6 +103,8 @@ const myProducts = [
     title: "Casual Wear",
     description: "Comfortable and stylish casual wear for everyday use.",
     rating: 4.8,
+     price: 25, // required
+  color: "Red",
   },
   {
     id: 2,
@@ -140,6 +112,8 @@ const myProducts = [
     title: "Printed Shirt",
     description: "Elegant printed shirts for all occasions.",
     rating: 4.6,
+     price: 325, // required
+  color: "Red",
   },
   {
     id: 3,
@@ -147,6 +121,8 @@ const myProducts = [
     title: "Women Shirt",
     description: "Stylish women shirts with modern design.",
     rating: 4.9,
+     price: 2, // required
+  color: "Red",
   },
 ];
 

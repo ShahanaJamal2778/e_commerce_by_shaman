@@ -8,6 +8,7 @@ import Subscribe from "../Subscribe/Subscribe";
 import Popup from "../Popup/Popup";
 import FAQ from "../FAQ/FAQ";
 import BannerSection from "../Banner/BannerSection";
+import Testimonials from "../Testimonials/Testimonials"
 
 import TopSellingProducts from "../TopProducts/TopSellingProducts";
 import ProductsSection from "../Products/ProductsSection";
@@ -47,6 +48,8 @@ const myProducts = [
     title: "Casual Wear",
     description: "Comfortable and stylish casual wear for everyday use.",
     rating: 4.8,
+    price: 25, // required
+  color: "Red", // optional
   },
   {
     id: 2,
@@ -54,13 +57,19 @@ const myProducts = [
     title: "Printed Shirt",
     description: "Elegant headphones for all occasions.",
     rating: 4.6,
+    price: 25, // required
+ 
+  color: "Red", // optional
   },
   {
     id: 3,
      img: "",
     title: "Women Shirt",
-    description: "Stylish mobile with modern design.",
+    description: "Stylish mobile with modern design for all occasions.",
     rating: 4.9,
+    price: 25, // required
+ 
+  color: "Red", // optional
   },
 ];
 
@@ -73,6 +82,9 @@ const electronicsProducts = [
     rating: 4.6,
     color: "Black",
     aosDelay: "0",
+
+    price: 25, // required
+  
   },
   {
     id: 2,
@@ -81,6 +93,8 @@ const electronicsProducts = [
     rating: 4.4,
     color: "Gray",
     aosDelay: "200",
+    price: 25, // required
+  
   },
   {
     id: 3,
@@ -89,6 +103,8 @@ const electronicsProducts = [
     rating: 4.8,
     color: "Silver",
     aosDelay: "400",
+    price: 25, // required
+ 
   },
   {
     id: 4,
@@ -97,6 +113,8 @@ const electronicsProducts = [
     rating: 4.5,
     color: "Black",
     aosDelay: "600",
+    price: 25, // required
+  
   },
 ];
 

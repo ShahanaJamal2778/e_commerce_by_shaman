@@ -10,7 +10,7 @@ import FAQ from "../FAQ/FAQ";
 import TopSellingProducts from "../TopProducts/TopSellingProducts";
 import ProductsSection from "../Products/ProductsSection";
 import BannerSection from "../Banner/BannerSection";
-
+import Testimonials from "../Testimonials/Testimonials"
 export default function KidsWearPage() {
   const [orderPopup, setOrderPopup] = React.useState(false);
    const kidsFAQs = [
@@ -47,6 +47,8 @@ const myProducts = [
     title: "Casual Wear",
     description: "Comfortable and stylish casual wear for everyday use.",
     rating: 4.8,
+     price: 25, // required
+  color: "Red",
   },
   {
     id: 2,
@@ -54,6 +56,8 @@ const myProducts = [
     title: "Printed Shirt",
     description: "Elegant printed shirts for all occasions.",
     rating: 4.6,
+     price: 27, // required
+  color: "Red",
   },
   {
     id: 3,
@@ -61,6 +65,8 @@ const myProducts = [
     title: "Women Shirt",
     description: "Stylish women shirts with modern design.",
     rating: 4.9,
+     price: 234, // required
+  color: "Red",
   },
 ];
 
@@ -73,6 +79,8 @@ const kidsProducts = [
     rating: 4.9,
     color: "Multi Color",
     aosDelay: "0",
+     price: 25, // required
+ 
   },
   {
     id: 2,
@@ -81,6 +89,7 @@ const kidsProducts = [
     rating: 4.7,
     color: "Pastel",
     aosDelay: "200",
+     price: 25, // required
   },
   {
     id: 3,
@@ -89,6 +98,7 @@ const kidsProducts = [
     rating: 4.8,
     color: "Red",
     aosDelay: "400",
+     price: 25, // required
   },
   {
     id: 4,
@@ -97,6 +107,7 @@ const kidsProducts = [
     rating: 4.6,
     color: "Soft Blue",
     aosDelay: "600",
+     price: 25, // required
   },
 ];
 
@@ -138,6 +149,8 @@ const kidsProducts = [
       products={kidsProducts}
     />
       
+
+
       <Footer />
 
       <Popup orderPopup={orderPopup} setOrderPopup={setOrderPopup} />

@@ -14,6 +14,7 @@ import Img4 from "../../assets/men/men4.png";
 import ProductsSection from "../Products/ProductsSection";
 import TopSellingProducts from "../TopProducts/TopSellingProducts";
 import BannerSection from "../Banner/BannerSection";
+import Testimonials from "../Testimonials/Testimonials"
 
 export default function MenWearPage() {
   const [orderPopup, setOrderPopup] = React.useState(false);
@@ -43,6 +44,8 @@ const myProducts = [
     title: "Casual Wear",
     description: "Comfortable and stylish casual wear for everyday use.",
     rating: 4.8,
+     price: 25, // required
+  color: "Red",
   },
   {
     id: 2,
@@ -50,6 +53,8 @@ const myProducts = [
     title: "Printed Shirt",
     description: "Elegant printed shirts for all occasions.",
     rating: 4.6,
+     price: 25, // required
+  color: "Red",
   },
   {
     id: 3,
@@ -57,6 +62,8 @@ const myProducts = [
     title: "Women Shirt",
     description: "Stylish women shirts with modern design.",
     rating: 4.9,
+     price: 25, // required
+  color: "Red",
   },
 ];
 
@@ -108,6 +115,8 @@ const menProducts = [
     rating: 4.8,
     color: "Black",
     aosDelay: "0",
+    price: 26, 
+    
   },
   {
     id: 2,
@@ -116,6 +125,7 @@ const menProducts = [
     rating: 4.6,
     color: "Blue",
     aosDelay: "200",
+    price: 26, 
   },
   {
     id: 3,
@@ -124,6 +134,7 @@ const menProducts = [
     rating: 4.7,
     color: "Grey",
     aosDelay: "400",
+    price: 26, 
   },
   {
     id: 4,
@@ -132,6 +143,7 @@ const menProducts = [
     rating: 4.5,
     color: "Olive",
     aosDelay: "600",
+    price: 26, 
   },
 ];
 
