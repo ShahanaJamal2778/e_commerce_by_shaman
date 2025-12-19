@@ -48,7 +48,7 @@ import MenWearPage from "./components/Pages/MensWearPage.jsx";
 import WomenWearPage from "./components/Pages/WomenWearPage.jsx";
 import KidsWearPage from "./components/Pages/KidsWearPage.jsx";
 import ElecttronicsPage from "./components/Pages/ElectronicsPage.jsx";
-import CartPage from "./components/cart/cartPage.jsx";
+import CartPage from "./components/cart/CartPage.jsx";
 import { CartProvider } from "./components/context/CartContext";
 
 const App = () => {
