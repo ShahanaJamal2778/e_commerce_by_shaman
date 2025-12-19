@@ -159,15 +159,15 @@ const KidsHero = ({ handleOrderPopup }) => {
       <div className="absolute top-0 left-0 w-full h-40 bg-white/40 dark:bg-gray-900/20 rounded-b-[50%]"></div>
 
       {/* Wave overlay bottom */}
-      <svg
-        className="absolute bottom-0 left-0 w-full"
-        viewBox="0 0 1440 320"
-      >
-        <path
-          fill="#ffffff33"
-          d="M0,192L80,186.7C160,181,320,171,480,181.3C640,192,800,224,960,250.7C1120,277,1280,299,1360,309.3L1440,320L1440,0L1360,0..."
-        ></path>
-      </svg>
+    <svg
+  className="absolute bottom-0 left-0 w-full"
+  viewBox="0 0 1440 320"
+>
+  <path
+    fill="#ffffff33"
+    d="M0,192L80,186.7C160,181,320,171,480,181.3C640,192,800,224,960,250.7C1120,277,1280,299,1360,309.3L1440,320L1440,0L0,0Z"
+  ></path>
+</svg>
 
       {/* Slider container */}
       <div className="container relative z-10 pb-10 sm:pb-0">

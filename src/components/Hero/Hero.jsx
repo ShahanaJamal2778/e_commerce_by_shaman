@@ -67,14 +67,15 @@ const Hero = ({ handleOrderPopup }) => {
 
       {/* Wave overlay bottom */}
       <svg
-        className="absolute bottom-0 left-0 w-full"
-        viewBox="0 0 1440 320"
-      >
-        <path
-          fill="#ffffff33"
-          d="M0,192L80,186.7C160,181,320,171,480,181.3C640,192,800,224,960,250.7C1120,277,1280,299,1360,309.3L1440,320L1440,0L1360,0..."
-        ></path>
-      </svg>
+  className="absolute bottom-0 left-0 w-full"
+  viewBox="0 0 1440 320"
+>
+  <path
+    fill="#ffffff33"
+    d="M0,192L80,186.7C160,181,320,171,480,181.3C640,192,800,224,960,250.7C1120,277,1280,299,1360,309.3L1440,320L1440,0L0,0Z"
+  ></path>
+</svg>
+
 
       {/* hero section */}
       <div className="container pb-8 sm:pb-0">
@@ -91,7 +92,7 @@ const Hero = ({ handleOrderPopup }) => {
         <img
           src={data.img}
           alt=""
-          className="absolute  w-full h-full object-cover"
+          className=" w-full h-full object-cover"
         />
 
         {/* Dark overlay (optional for readability) */}
