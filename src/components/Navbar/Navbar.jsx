@@ -70,13 +70,13 @@ const Navbar = ({ handleOrderPopup }) => {
             {/* Order button */}
             <button
               onClick={handleOrderPopup}
-              className="bg-gradient-to-r from-primary to-secondary transition-all duration-200 text-white py-2 px-6 rounded-full flex items-center gap-3 group"
+              className="bg-gradient-to-r from-primary to-secondary transition-all duration-200 text-white py-1 px-3 sm:py-2 sm:px-6 rounded-full flex items-center gap-2 sm:gap-3 group"
             >
               <span className="group-hover:block hidden transition-all duration-200">Order</span>
-              <FaCartShopping className="text-xl text-white drop-shadow-sm cursor-pointer" />
+              <FaCartShopping className="text-lg sm:text-xl text-white drop-shadow-sm cursor-pointer" />
             </button>
 
-            <a href="/login" className="bg-gradient-to-r from-primary to-secondary inline-block  hover:text-primary duration-200 py-1 px-6 rounded-full text-white">
+            <a href="/login" className="bg-gradient-to-r from-primary to-secondary inline-block hover:text-white hover:opacity-90 duration-200 py-1 px-3 sm:px-6 rounded-full text-white text-sm sm:text-base">
               Login
             </a>
 
@@ -87,11 +87,11 @@ const Navbar = ({ handleOrderPopup }) => {
       </div>
 
       {/* Lower Navbar */}
-      <div data-aos="zoom-in" className="flex justify-center bg-white dark:bg-gray-900">
-        <ul className="sm:flex hidden items-center gap-4">
+      <div data-aos="zoom-in" className="flex justify-center bg-white dark:bg-gray-900 py-2 sm:py-0">
+        <ul className="flex flex-wrap justify-center items-center gap-3 sm:gap-4 w-full px-2 sm:px-0">
           {Menu.map((data) => (
             <li key={data.id}>
-              <a href={data.link} className="inline-block px-4 hover:text-primary duration-200">
+              <a href={data.link} className="inline-block px-2 sm:px-4 text-sm sm:text-base hover:text-primary duration-200">
                 {data.name}
               </a>
             </li>
