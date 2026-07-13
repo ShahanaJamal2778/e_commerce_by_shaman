@@ -4,7 +4,7 @@ import Image3 from "../../assets/hero/elect.png";
 const ImageList = [
 {
     id: 1,
-    img: "https://copilot.microsoft.com/th/id/BCO.b14101f0-f125-431b-bbe3-88bc49aa17b2.png",
+    img: "https://static.iphoned.nl/orca/products/23030/apple-iphone-16-pro-max.png",
     title: "Massive Deals on Premium Electronics!",
     description:
       "Upto 60% OFF on earphones, accessories, smart devices and much more.",

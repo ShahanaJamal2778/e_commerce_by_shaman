@@ -11,3 +11,4 @@ export default function BgEffect({ children, className }) {
     </div>
   );
 }
+a
